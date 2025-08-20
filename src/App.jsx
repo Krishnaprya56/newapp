@@ -16,9 +16,9 @@ function App() {
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
       </div>
-      <h1>This is a branch 2</h1>
+      <h1>This is a branch 3</h1>
       <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
+        <button onClick={() => sitetCount((count) => count + 1)}>
           count is {count}
         </button>
         <p>
